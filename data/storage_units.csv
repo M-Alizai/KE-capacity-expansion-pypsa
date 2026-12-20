@@ -1,0 +1,4 @@
+name,bus,carrier,p_nom,p_nom_extendable,p_nom_max,max_hours,efficiency_store,efficiency_dispatch,capital_cost,marginal_cost,build_year,lifetime
+BESS FY33,KE,Battery,0,True,97.86,4,0.95,0.95,150000,0,2033,15
+BESS FY34,KE,Battery,0,True,72.846,4,0.95,0.95,150000,0,2034,15
+BESS FY35,KE,Battery,0,True,200.0,4,0.95,0.95,150000,0,2035,15

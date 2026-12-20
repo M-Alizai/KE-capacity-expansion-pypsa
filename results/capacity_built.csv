@@ -1,0 +1,10 @@
+name,carrier,build_year,Maximum (MW),Built (MW)
+Bela Project,Solar,2028,100.0,100.0
+Winder Project,Solar,2028,50.0,50.0
+Deh Metha Ghar,Solar,2030,150.0,150.0
+Deh Halkani,Solar,2030,120.0,120.0
+Dhabeji S (hybrid),Solar,2032,175.0,175.0
+Dhabeji W (hybrid),Wind,2034,65.0,65.0
+BESS FY33,Battery,2033,97.9,0.0
+BESS FY34,Battery,2034,72.8,0.0
+BESS FY35,Battery,2035,200.0,0.0
